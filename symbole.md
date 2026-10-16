@@ -56,7 +56,7 @@ Die globale KI-Gestaltung darf ausgeschaltet sein, während die manuelle Auswahl
 
 ## Farben, Website-Stile und Mail
 
-Das Modul bringt eine neutrale Darstellung mit. Eine Website kann ihre eigenen Klassen, Farben und passende Maildarstellung über den [Gestaltungsadapter](https://github.com/jan-erbert/ai-beitragseinreichung-drupal/wiki/entwicklung#gestaltungsadapter-fur-websites) verwenden. Diese Gestaltung wird nicht als HTML von der KI erfunden.
+Das Modul bringt eine neutrale Darstellung mit. Eine Website kann ihre eigenen Klassen, Farben und passende Maildarstellung über den [Gestaltungsadapter](https://github.com/jan-erbert/ai-beitragseinreichung-drupal/wiki/entwicklung#gestaltungsadapter-f%C3%BCr-websites) verwenden. Diese Gestaltung wird nicht als HTML von der KI erfunden.
 
 Moduleigene Symbole werden in Benachrichtigungen als lokale PNG-/CID-Bestandteile angezeigt. Individuelle Website-Klassen benötigen eine passende Mailabbildung im Hauptprojekt. Beitragsfotos folgen den getrennten [Mailbild-Regeln](https://github.com/jan-erbert/ai-beitragseinreichung-drupal/wiki/beitrag-einreichen#7-mail-und-versandstatus).
 

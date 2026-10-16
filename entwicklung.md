@@ -91,6 +91,6 @@ Browserprüfungen ergänzen Formulartests: Maus-/Tastaturauswahl, Speichern, Feh
 
 ## Dokumentation pflegen
 
-Funktionsänderungen im selben Arbeitsgang in der jeweiligen Anleitung und im Changelog nachführen. Modulstandard, individuelle Website-Konfiguration und offene Entscheidungen getrennt beschreiben. Links, Navigation und Bilder prüfen; [MkDocs strikt bauen](https://github.com/jan-erbert/ai-beitragseinreichung-drupal/wiki/backstage#lokal-prufen).
+Funktionsänderungen im selben Arbeitsgang in der jeweiligen Anleitung und im Changelog nachführen. Modulstandard, individuelle Website-Konfiguration und offene Entscheidungen getrennt beschreiben. Links, Navigation und Bilder prüfen; [MkDocs strikt bauen](https://github.com/jan-erbert/ai-beitragseinreichung-drupal/wiki/backstage#lokal-pr%C3%BCfen).
 
 [Zur Startseite](https://github.com/jan-erbert/ai-beitragseinreichung-drupal/wiki/Home) · Weiter: [Dokumentation und Backstage](https://github.com/jan-erbert/ai-beitragseinreichung-drupal/wiki/backstage)
